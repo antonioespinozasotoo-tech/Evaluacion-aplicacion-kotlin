@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">aespinozaeva!</string>
+
+    <!-- Imagen -->
+    <string name="logo_del_restaurante">Logo del restaurante</string>
+
+    <!-- Título -->
+    <string name="restaurant">Restaurant</string>
+
+    <!-- Platos -->
+    <string name="pastel_de_choclo_12_000">Pastel de Choclo ($12.000)</string>
+    <string name="cazuela_10_000">Cazuela ($10.000)</string>
+
+    <!-- Cantidad -->
+    <string name="cant">Cant.</string>
+
+    <!-- Subtotales y total con placeholders -->
+    <string name="subtotal">Subtotal: %1$s</string>
+    <string name="total">TOTAL: %1$s</string>
+
+    <!-- Resumen -->
+    <string name="comida">Comida:</string>
+
+    <!-- Propina -->
+    <string name="propina_10">Propina 10%</string>
+    <string name="subtotal_0">Subtotal: $0</string>
+</resources>
